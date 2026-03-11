@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Notification to Telegram Bot </title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <form method="post" action="/sent">
+
+            <h1> Send notification to Telegram </h1>
+            <label for="fullname">Fullname : </label>
+            <input type="text" name="fullname"
+                    placeholder="Enter your fullname : "><br>
+            <label for="email">Email :</label>
+            <input type="email" name="email"
+            placeholder="Enter your email" required><br>
+            <label for="position">Position :</label>
+            <select name="position" id="position" required>
+                    <option value="" disabled selected hidden>Select position</option>
+                    <option value="IT">IT</option>
+                    <option value="Design">Design</option>
+                    <option value="Accounting">Accounting</option>
+            </select><br>
+            <label for="description">Description :</label><br>
+            <textarea name="description" id="" placeholder="Enter Your Description "></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</body>
+</html>
